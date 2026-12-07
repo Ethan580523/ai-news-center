@@ -1,61 +1,61 @@
 {
-  "last_updated": "2026-12-07 02:16:38",
+  "last_updated": "2026-12-07 12:45:21",
   "news": [
     {
       "type": "HackerNews",
-      "title": "Making open-source models reliable research assistants for mathematicians",
-      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://hy.tencent.ai/research...",
-      "score": 787
+      "title": "RCE Exploit in TeamViewer",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.teamviewer.com/en/...",
+      "score": 115
     },
     {
       "type": "HackerNews",
-      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
-      "url": "https://github.com/matu6968/open-mt7601u-fw",
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://github.com/matu6968/op...",
-      "score": 97
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.jakobmaier.at/post...",
+      "score": 93
     },
     {
       "type": "HackerNews",
-      "title": "Cracking the cryptogram in a Zürich law firm's window",
-      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.dogatekin.com/blog...",
-      "score": 434
-    },
-    {
-      "type": "HackerNews",
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.reuters.com/world/...",
-      "score": 138
-    },
-    {
-      "type": "HackerNews",
-      "title": "I randomly started caring about coconut water",
-      "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://natewooding.com/blog/h...",
-      "score": 331
-    },
-    {
-      "type": "HackerNews",
-      "title": "Show HN: German Enigma Machine Walkthrough",
-      "url": "https://raemond.com/enigma/",
-      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://raemond.com/enigma/...",
-      "score": 76
-    },
-    {
-      "type": "HackerNews",
-      "title": "LLM UI smells and how to avoid them",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://gist.github.com/birep/...",
-      "score": 747
-    },
-    {
-      "type": "HackerNews",
-      "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
-      "url": "https://unseen-japan.com/karte-data-leak-japan-banks/",
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://unseen-japan.com/karte...",
+      "title": "The smooth 4D Poincaré conjecture is apparently false",
+      "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
+      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://kim-em.github.io/blog/...",
       "score": 27
+    },
+    {
+      "type": "HackerNews",
+      "title": "Hardware design rules you should never break",
+      "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://predictabledesigns.com...",
+      "score": 351
+    },
+    {
+      "type": "HackerNews",
+      "title": "So all software is free as in money now?",
+      "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://matduggan.com/so-all-s...",
+      "score": 55
+    },
+    {
+      "type": "HackerNews",
+      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+      "url": "https://wasmdroid.dev/",
+      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://wasmdroid.dev/...",
+      "score": 50
+    },
+    {
+      "type": "HackerNews",
+      "title": "Z86_PC – Full PC Platform and FPGA SoC for Z86",
+      "url": "https://github.com/nand2mario/z86_pc",
+      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://github.com/nand2mario/...",
+      "score": 9
+    },
+    {
+      "type": "HackerNews",
+      "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
+      "url": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean",
+      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://dashbit.co/blog/formal...",
+      "score": 66
     }
   ]
 }
