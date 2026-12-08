@@ -1,61 +1,61 @@
 {
-  "last_updated": "2026-12-07 12:45:21",
+  "last_updated": "2026-12-08 03:59:41",
   "news": [
     {
       "type": "HackerNews",
-      "title": "RCE Exploit in TeamViewer",
-      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.teamviewer.com/en/...",
-      "score": 115
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.openwall.com/lists...",
+      "score": 453
     },
     {
       "type": "HackerNews",
-      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
-      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
-      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.jakobmaier.at/post...",
-      "score": 93
+      "title": "Thank You HN: Six Years of Mathematics",
+      "url": null,
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：...",
+      "score": 745
     },
     {
       "type": "HackerNews",
-      "title": "The smooth 4D Poincaré conjecture is apparently false",
-      "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://kim-em.github.io/blog/...",
-      "score": 27
+      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://techcrunch.com/2026/12...",
+      "score": 80
     },
     {
       "type": "HackerNews",
-      "title": "Hardware design rules you should never break",
-      "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
-      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://predictabledesigns.com...",
-      "score": 351
+      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "url": "https://zhoujingyu.com/nedo/",
+      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://zhoujingyu.com/nedo/...",
+      "score": 40
     },
     {
       "type": "HackerNews",
-      "title": "So all software is free as in money now?",
-      "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://matduggan.com/so-all-s...",
-      "score": 55
+      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://orca.security/resource...",
+      "score": 191
     },
     {
       "type": "HackerNews",
-      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
-      "url": "https://wasmdroid.dev/",
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://wasmdroid.dev/...",
-      "score": 50
+      "title": "Ask HN: Is Learning a Waste of Time?",
+      "url": null,
+      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：...",
+      "score": 423
     },
     {
       "type": "HackerNews",
-      "title": "Z86_PC – Full PC Platform and FPGA SoC for Z86",
-      "url": "https://github.com/nand2mario/z86_pc",
-      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://github.com/nand2mario/...",
-      "score": 9
+      "title": "Qwen 4 Is Looped, 18.3 pts on LiveCodeBench, 6.7 pts on AIME, Zero Regressions",
+      "url": "https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/",
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://blog.tiltastech.com/pr...",
+      "score": 32
     },
     {
       "type": "HackerNews",
-      "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
-      "url": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean",
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://dashbit.co/blog/formal...",
-      "score": 66
+      "title": "They are vibecoding in the field",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://fig.blue/posts/they-ar...",
+      "score": 476
     }
   ]
 }
