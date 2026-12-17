@@ -1,61 +1,61 @@
 {
-  "last_updated": "2026-12-17 12:29:15",
+  "last_updated": "2026-12-17 19:31:44",
   "news": [
     {
       "type": "HackerNews",
-      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://mistral.ai/news/mistra...",
+      "score": 192
+    },
+    {
+      "type": "HackerNews",
+      "title": "Bill C-22's passage is a generational mistake",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://openmedia.org/press/it...",
+      "score": 890
+    },
+    {
+      "type": "HackerNews",
+      "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://opencode.ai/changelog/...",
+      "score": 599
+    },
+    {
+      "type": "HackerNews",
+      "title": "Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.anthropic.com/conj...",
+      "score": 240
+    },
+    {
+      "type": "HackerNews",
+      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
       "url": null,
-      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：...",
-      "score": 1794
+      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：...",
+      "score": 467
     },
     {
       "type": "HackerNews",
-      "title": "The end of Anna's Archive",
-      "url": "https://annas-archive.gl/",
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://annas-archive.gl/...",
-      "score": 3400
+      "title": "1Password Autofill Leaked Name, Email and Card Digits",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.terra.security/blo...",
+      "score": 70
     },
     {
       "type": "HackerNews",
-      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-      "url": null,
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：...",
-      "score": 206
+      "title": "Go 1.28 Release Candidate is released",
+      "url": "https://go.dev/doc/go1.28",
+      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://go.dev/doc/go1.28...",
+      "score": 73
     },
     {
       "type": "HackerNews",
-      "title": "Own Your Phone",
-      "url": "https://www.ownyourphone.org/",
-      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.ownyourphone.org/...",
-      "score": 1362
-    },
-    {
-      "type": "HackerNews",
-      "title": "2027 is prime year",
-      "url": "https://community.wolfram.com/t/2027-is-prime-year/28811",
-      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://community.wolfram.com/...",
-      "score": 154
-    },
-    {
-      "type": "HackerNews",
-      "title": "Linux privilege escalation on every kernel from v4.20",
-      "url": "https://seclists.org/oss-sec/2026/q4/1214",
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://seclists.org/oss-sec/2...",
-      "score": 482
-    },
-    {
-      "type": "HackerNews",
-      "title": "Windscribe Is Leaving Canada",
-      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://windscribe.com/blog/wi...",
-      "score": 522
-    },
-    {
-      "type": "HackerNews",
-      "title": "Typography of Neon Genesis Evangelion (2019)",
-      "url": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion",
-      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://fontsinuse.com/uses/28...",
-      "score": 104
+      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://github.com/php/php-src...",
+      "score": 186
     }
   ]
 }
