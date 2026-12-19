@@ -1,61 +1,61 @@
 {
-  "last_updated": "2026-12-19 11:33:36",
+  "last_updated": "2026-12-19 16:35:52",
   "news": [
+    {
+      "type": "HackerNews",
+      "title": "Mitnc – MIT for everyone except Anthropic license",
+      "url": "https://github.com/the-shop/mitnc",
+      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://github.com/the-shop/mi...",
+      "score": 28
+    },
+    {
+      "type": "HackerNews",
+      "title": "UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975",
+      "url": "https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her",
+      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.westsiderag.com/20...",
+      "score": 134
+    },
+    {
+      "type": "HackerNews",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://twitter.com/mark_k/sta...",
+      "score": 489
+    },
+    {
+      "type": "HackerNews",
+      "title": "The Wastefulness of Tech",
+      "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://tadaima.bearblog.dev/b...",
+      "score": 253
+    },
+    {
+      "type": "HackerNews",
+      "title": "Low Tech Webring Directory",
+      "url": "https://emreed.net/LowTech_Directory",
+      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://emreed.net/LowTech_Dir...",
+      "score": 7
+    },
     {
       "type": "HackerNews",
       "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
       "url": null,
-      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：...",
-      "score": 153
+      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：...",
+      "score": 712
     },
     {
       "type": "HackerNews",
-      "title": "Anna's Archive Torrent Swarm Triage",
-      "url": "https://project-elyx.github.io/ATor/",
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://project-elyx.github.io...",
-      "score": 1214
+      "title": "Lisperati 1000 DIY handheld computer",
+      "url": "https://github.com/drcode/lisperati-1000-diy",
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://github.com/drcode/lisp...",
+      "score": 39
     },
     {
       "type": "HackerNews",
-      "title": "Muse Glimmer 1.5",
-      "url": "https://dev.meta.ai/models/muse-glimmer",
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://dev.meta.ai/models/mus...",
-      "score": 576
-    },
-    {
-      "type": "HackerNews",
-      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
-      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://weirdware.io/aurora/cy...",
-      "score": 270
-    },
-    {
-      "type": "HackerNews",
-      "title": "PureDarwin 2026.12: A Fresh Start",
-      "url": "https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html",
-      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://puredarwin.org/news/Pu...",
-      "score": 27
-    },
-    {
-      "type": "HackerNews",
-      "title": "The Missing IBM Slides",
-      "url": "https://mylesmarino.com/posts/ibm",
-      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://mylesmarino.com/posts/...",
-      "score": 63
-    },
-    {
-      "type": "HackerNews",
-      "title": "GTA VI Now Playable at 30 FPS on Linux",
-      "url": "https://portwatch-vi.xyz/",
-      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://portwatch-vi.xyz/...",
-      "score": 478
-    },
-    {
-      "type": "HackerNews",
-      "title": "Gemini Helium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://blog.google/innovation...",
-      "score": 720
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.npr.org/2026/12/19...",
+      "score": 151
     }
   ]
 }
