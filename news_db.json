@@ -1,61 +1,61 @@
 {
-  "last_updated": "2026-12-19 16:35:52",
+  "last_updated": "2026-12-19 20:55:11",
   "news": [
     {
       "type": "HackerNews",
-      "title": "Mitnc – MIT for everyone except Anthropic license",
-      "url": "https://github.com/the-shop/mitnc",
-      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://github.com/the-shop/mi...",
-      "score": 28
+      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "url": null,
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：...",
+      "score": 480
     },
     {
       "type": "HackerNews",
-      "title": "UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975",
-      "url": "https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her",
-      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.westsiderag.com/20...",
-      "score": 134
+      "title": "Brilliant Computer Chip Diné Weaving",
+      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：http://www.righto.com/2026/12/...",
+      "score": 78
+    },
+    {
+      "type": "HackerNews",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://github.com/the-shop/mi...",
+      "score": 1274
     },
     {
       "type": "HackerNews",
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
       "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://twitter.com/mark_k/sta...",
-      "score": 489
+      "score": 1461
     },
     {
       "type": "HackerNews",
-      "title": "The Wastefulness of Tech",
-      "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
-      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://tadaima.bearblog.dev/b...",
-      "score": 253
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.theregister.com/se...",
+      "score": 139
     },
     {
       "type": "HackerNews",
-      "title": "Low Tech Webring Directory",
-      "url": "https://emreed.net/LowTech_Directory",
-      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://emreed.net/LowTech_Dir...",
-      "score": 7
+      "title": "The Law of Leaky Abstractions (2002)",
+      "url": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/",
+      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.joelonsoftware.com...",
+      "score": 50
     },
     {
       "type": "HackerNews",
       "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
       "url": null,
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：...",
-      "score": 712
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：...",
+      "score": 952
     },
     {
       "type": "HackerNews",
-      "title": "Lisperati 1000 DIY handheld computer",
-      "url": "https://github.com/drcode/lisperati-1000-diy",
-      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://github.com/drcode/lisp...",
-      "score": 39
-    },
-    {
-      "type": "HackerNews",
-      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.npr.org/2026/12/19...",
-      "score": 151
+      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "url": null,
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：...",
+      "score": 113
     }
   ]
 }
