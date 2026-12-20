@@ -1,61 +1,61 @@
 {
-  "last_updated": "2026-12-20 16:54:13",
+  "last_updated": "2026-12-20 21:09:08",
   "news": [
     {
       "type": "HackerNews",
-      "title": "Block Anthropic traffic from your websites",
-      "url": "https://github.com/LEXUGE/robotic",
-      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://github.com/LEXUGE/robo...",
-      "score": 900
+      "title": "3FS: High Performance Distributed Filesystem",
+      "url": "https://github.com/deepseek-ai/3fs",
+      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://github.com/deepseek-ai...",
+      "score": 168
+    },
+    {
+      "type": "HackerNews",
+      "title": "Mistral 5 Architecture Notes",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://sebastianraschka.com/b...",
+      "score": 208
+    },
+    {
+      "type": "HackerNews",
+      "title": "Ask HN: What are your predictions for 2027?",
+      "url": null,
+      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：...",
+      "score": 196
+    },
+    {
+      "type": "HackerNews",
+      "title": "A 17 year old macOS bug",
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://blog.yossarian.net/202...",
+      "score": 82
+    },
+    {
+      "type": "HackerNews",
+      "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+      "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.core77.com/posts/1...",
+      "score": 28
+    },
+    {
+      "type": "HackerNews",
+      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://paul.koeck.dev/writeup...",
+      "score": 58
     },
     {
       "type": "HackerNews",
       "title": "Show HN: A web browser for going down rabbit holes",
       "url": null,
       "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：...",
-      "score": 244
+      "score": 367
     },
     {
       "type": "HackerNews",
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "url": "https://colinhacks.com/essays/typescript-content-mappers",
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://colinhacks.com/essays/...",
-      "score": 387
-    },
-    {
-      "type": "HackerNews",
-      "title": "Rome: Rise and Fall – A new C64 strategy game",
-      "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
-      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://windigoproductions.itc...",
-      "score": 93
-    },
-    {
-      "type": "HackerNews",
-      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
-      "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.youtube.com/watch?...",
-      "score": 60
-    },
-    {
-      "type": "HackerNews",
-      "title": "We Still Need to Memorise",
-      "url": "https://www.dcaulfield.com/memorisation-chatgpt",
-      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.dcaulfield.com/mem...",
-      "score": 182
-    },
-    {
-      "type": "HackerNews",
-      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.uab.edu/medicine/c...",
-      "score": 13
-    },
-    {
-      "type": "HackerNews",
-      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
-      "url": "https://mightycamera.com/pro",
-      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://mightycamera.com/pro...",
-      "score": 124
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "url": "https://luxir.org/",
+      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://luxir.org/...",
+      "score": 54
     }
   ]
 }
