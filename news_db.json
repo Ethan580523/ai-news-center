@@ -1,61 +1,61 @@
 {
-  "last_updated": "2026-12-20 21:09:08",
+  "last_updated": "2026-12-21 04:14:59",
   "news": [
     {
       "type": "HackerNews",
-      "title": "3FS: High Performance Distributed Filesystem",
-      "url": "https://github.com/deepseek-ai/3fs",
-      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://github.com/deepseek-ai...",
-      "score": 168
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://verne.sh/goodbye-anthr...",
+      "score": 561
+    },
+    {
+      "type": "HackerNews",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://danclark.org/blog/anth...",
+      "score": 284
+    },
+    {
+      "type": "HackerNews",
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.ey.com/en_gl/newsr...",
+      "score": 79
+    },
+    {
+      "type": "HackerNews",
+      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+      "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.tbsnews.net/econom...",
+      "score": 26
+    },
+    {
+      "type": "HackerNews",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://paul.koeck.dev/writeup...",
+      "score": 561
+    },
+    {
+      "type": "HackerNews",
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://tokyobrief.com/article...",
+      "score": 97
     },
     {
       "type": "HackerNews",
       "title": "Mistral 5 Architecture Notes",
       "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://sebastianraschka.com/b...",
-      "score": 208
+      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://sebastianraschka.com/b...",
+      "score": 383
     },
     {
       "type": "HackerNews",
-      "title": "Ask HN: What are your predictions for 2027?",
-      "url": null,
-      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：...",
-      "score": 196
-    },
-    {
-      "type": "HackerNews",
-      "title": "A 17 year old macOS bug",
-      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://blog.yossarian.net/202...",
-      "score": 82
-    },
-    {
-      "type": "HackerNews",
-      "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
-      "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.core77.com/posts/1...",
-      "score": 28
-    },
-    {
-      "type": "HackerNews",
-      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://paul.koeck.dev/writeup...",
-      "score": 58
-    },
-    {
-      "type": "HackerNews",
-      "title": "Show HN: A web browser for going down rabbit holes",
-      "url": null,
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：...",
-      "score": 367
-    },
-    {
-      "type": "HackerNews",
-      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
-      "url": "https://luxir.org/",
-      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://luxir.org/...",
-      "score": 54
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.cnbc.com/2026/12/2...",
+      "score": 194
     }
   ]
 }
