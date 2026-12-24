@@ -1,61 +1,61 @@
 {
-  "last_updated": "2026-12-23 18:43:10",
+  "last_updated": "2026-12-24 01:11:24",
   "news": [
+    {
+      "type": "HackerNews",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://micjm.com/blog/opus-5....",
+      "score": 101
+    },
+    {
+      "type": "HackerNews",
+      "title": "We are entering the software singularity",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://borischerny.com/ai/202...",
+      "score": 364
+    },
     {
       "type": "HackerNews",
       "title": "Shellvetica",
       "url": "https://eieio.games/shellvetica/",
       "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://eieio.games/shellvetic...",
-      "score": 298
-    },
-    {
-      "type": "HackerNews",
-      "title": "Beating optimized CUDA with ordinary Rust",
-      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.vectorware.com/blo...",
-      "score": 134
+      "score": 919
     },
     {
       "type": "HackerNews",
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.adriankrebs.ch/hn-...",
-      "score": 33
+      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.adriankrebs.ch/hn-...",
+      "score": 336
     },
     {
       "type": "HackerNews",
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "url": "https://github.com/erfanzar/inferrex",
-      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://github.com/erfanzar/in...",
-      "score": 236
+      "title": "I Stand with ASML",
+      "url": "https://lithowar.com/stand-with-asml/",
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://lithowar.com/stand-wit...",
+      "score": 49
     },
     {
       "type": "HackerNews",
-      "title": "Tell HN: Claude Is Stopping My Everything",
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://devin.ai/blog/neon-vs-...",
+      "score": 56
+    },
+    {
+      "type": "HackerNews",
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://jamanetwork.com/journa...",
+      "score": 88
+    },
+    {
+      "type": "HackerNews",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
       "url": null,
       "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：...",
-      "score": 1481
-    },
-    {
-      "type": "HackerNews",
-      "title": "Inference Engineering for Decision Models",
-      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
-      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.baseten.co/blog/in...",
-      "score": 25
-    },
-    {
-      "type": "HackerNews",
-      "title": "What the hell happened to SkyMall's IP addresses?",
-      "url": "https://quin.fyi/posts/skymall.html",
-      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://quin.fyi/posts/skymall...",
-      "score": 13
-    },
-    {
-      "type": "HackerNews",
-      "title": "Anthropic doesn't need you forever",
-      "url": null,
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：...",
-      "score": 113
+      "score": 393
     }
   ]
 }
