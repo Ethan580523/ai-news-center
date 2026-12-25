@@ -1,61 +1,61 @@
 {
-  "last_updated": "2026-12-25 09:55:47",
+  "last_updated": "2026-12-25 18:22:58",
   "news": [
     {
       "type": "HackerNews",
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.semafor.com/articl...",
-      "score": 1553
+      "title": "Found a backdoor on my NixOS laptop",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://discourse.nixos.org/t/...",
+      "score": 332
     },
     {
       "type": "HackerNews",
-      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://twitter.com/wufang4061...",
-      "score": 575
+      "title": "Inference Cooperative is AI under users' control",
+      "url": "https://docs.inference.coop/",
+      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://docs.inference.coop/...",
+      "score": 104
     },
     {
       "type": "HackerNews",
-      "title": "Getting Started with Open Models",
-      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://gist.github.com/abalas...",
-      "score": 1067
+      "title": "The Grug Brained Developer (2022)",
+      "url": "https://grugbrain.dev/",
+      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://grugbrain.dev/...",
+      "score": 414
     },
     {
       "type": "HackerNews",
-      "title": "What's New in Ruby 4.1",
-      "url": "https://nithinbekal.com/posts/ruby-4-1/",
-      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://nithinbekal.com/posts/...",
-      "score": 159
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": null,
+      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：...",
+      "score": 126
     },
     {
       "type": "HackerNews",
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.openwall.com/lists...",
-      "score": 541
+      "title": "KFC Japan breach exposes up to 17.45M app accounts",
+      "url": "https://japan.kfc.co.jp/news_release/8208",
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://japan.kfc.co.jp/news_r...",
+      "score": 186
     },
     {
       "type": "HackerNews",
-      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
-      "url": "https://regolith-desktop.com/",
-      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://regolith-desktop.com/...",
-      "score": 36
+      "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+      "url": "https://github.com/ErikHellman/kiri/",
+      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://github.com/ErikHellman...",
+      "score": 19
     },
     {
       "type": "HackerNews",
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "url": "https://calif.io/research/airdrop",
-      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://calif.io/research/aird...",
-      "score": 306
+      "title": "France suspends online fine payments after ANSSI confirms compromise",
+      "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://hol.org/blog/france-an...",
+      "score": 100
     },
     {
       "type": "HackerNews",
-      "title": "Evenlab, a new color space",
-      "url": "https://meetevenlab.vercel.app/",
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://meetevenlab.vercel.app...",
-      "score": 49
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://twitter.com/ky__zo/sta...",
+      "score": 641
     }
   ]
 }
