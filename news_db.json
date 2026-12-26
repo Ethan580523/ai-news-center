@@ -1,61 +1,61 @@
 {
-  "last_updated": "2026-12-26 09:28:22",
+  "last_updated": "2026-12-26 17:23:52",
   "news": [
+    {
+      "type": "HackerNews",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://epoch.ai/data-insights...",
+      "score": 133
+    },
+    {
+      "type": "HackerNews",
+      "title": "Everyone is building something and no one is using anything",
+      "url": null,
+      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：...",
+      "score": 330
+    },
+    {
+      "type": "HackerNews",
+      "title": "Global Blackboard service outage due to security incident",
+      "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://status.blackboard.com/...",
+      "score": 31
+    },
+    {
+      "type": "HackerNews",
+      "title": "We are investigating a security incident affecting the Gem platform",
+      "url": "https://status.gem.com",
+      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://status.gem.com...",
+      "score": 59
+    },
+    {
+      "type": "HackerNews",
+      "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.reddit.com/r/claud...",
+      "score": 186
+    },
+    {
+      "type": "HackerNews",
+      "title": "Simpler, Faster, Alternative to Nix",
+      "url": "https://namios.dev/#",
+      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://namios.dev/#...",
+      "score": 197
+    },
+    {
+      "type": "HackerNews",
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://github.com/MaxGramser/...",
+      "score": 177
+    },
     {
       "type": "HackerNews",
       "title": "Freenet 1.0",
       "url": "https://freenet.org/about/news/freenet-1-0/",
-      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://freenet.org/about/news...",
-      "score": 1081
-    },
-    {
-      "type": "HackerNews",
-      "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "url": null,
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：...",
-      "score": 396
-    },
-    {
-      "type": "HackerNews",
-      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.science.org/doi/10...",
-      "score": 28
-    },
-    {
-      "type": "HackerNews",
-      "title": "End of an Era",
-      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.highcaffeineconten...",
-      "score": 399
-    },
-    {
-      "type": "HackerNews",
-      "title": "Happy Eyeballs v3 in Firefox",
-      "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://datatracker.ietf.org/m...",
-      "score": 21
-    },
-    {
-      "type": "HackerNews",
-      "title": "Thin NbP wires outperform copper in computer chips",
-      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.asminternational.o...",
-      "score": 78
-    },
-    {
-      "type": "HackerNews",
-      "title": "Bookworm is a 3D PDF reader",
-      "url": "https://github.com/resarytrew/bookworm",
-      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://github.com/resarytrew/...",
-      "score": 15
-    },
-    {
-      "type": "HackerNews",
-      "title": "Inference Cooperative",
-      "url": "https://docs.inference.coop/",
-      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://docs.inference.coop/...",
-      "score": 367
+      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://freenet.org/about/news...",
+      "score": 1324
     }
   ]
 }
