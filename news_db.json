@@ -1,61 +1,61 @@
 {
-  "last_updated": "2026-12-30 05:11:27",
+  "last_updated": "2026-12-30 13:44:24",
   "news": [
+    {
+      "type": "HackerNews",
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "url": null,
+      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：...",
+      "score": 518
+    },
+    {
+      "type": "HackerNews",
+      "title": "Why is it so hard to buy things that work? (2022)",
+      "url": "https://danluu.com/nothing-works/",
+      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://danluu.com/nothing-wor...",
+      "score": 65
+    },
     {
       "type": "HackerNews",
       "title": "A 26-year-old glibc bug that gives you root without a password",
       "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://wakefield.co/research/...",
-      "score": 905
+      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://wakefield.co/research/...",
+      "score": 1216
     },
     {
       "type": "HackerNews",
-      "title": "I Can't Afford to Quit Facebook",
-      "url": "https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/",
-      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://nickafter60.bearblog.d...",
-      "score": 37
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.adriankrebs.ch/blo...",
+      "score": 111
+    },
+    {
+      "type": "HackerNews",
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "url": "https://arxiv.org/abs/2612.42643",
+      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://arxiv.org/abs/2612.426...",
+      "score": 110
     },
     {
       "type": "HackerNews",
       "title": "Ask HN: Best short but information dense books?",
       "url": null,
       "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：...",
-      "score": 423
+      "score": 659
     },
     {
       "type": "HackerNews",
-      "title": "Unauthorized exfiltration from a testing environment",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://blog.google/innovation...",
-      "score": 1595
+      "title": "Beating Neural Nets with Code",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://trinkle23897.github.io...",
+      "score": 169
     },
     {
       "type": "HackerNews",
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://krebsonsecurity.com/20...",
-      "score": 203
-    },
-    {
-      "type": "HackerNews",
-      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://mainichi.jp/english/ar...",
-      "score": 241
-    },
-    {
-      "type": "HackerNews",
-      "title": "Europe's Electricity, Live",
-      "url": "https://380kv.eu/",
-      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://380kv.eu/...",
-      "score": 636
-    },
-    {
-      "type": "HackerNews",
-      "title": "France's National Assembly website defaced",
-      "url": "https://www.assemblee-nationale.fr/",
-      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.assemblee-national...",
-      "score": 20
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://twitter.com/GeorgeLuba...",
+      "score": 788
     }
   ]
 }
