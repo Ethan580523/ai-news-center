@@ -1,61 +1,61 @@
 {
-  "last_updated": "2026-12-29 23:09:45",
+  "last_updated": "2026-12-30 05:11:27",
   "news": [
     {
       "type": "HackerNews",
       "title": "A 26-year-old glibc bug that gives you root without a password",
       "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://wakefield.co/research/...",
-      "score": 479
+      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://wakefield.co/research/...",
+      "score": 905
+    },
+    {
+      "type": "HackerNews",
+      "title": "I Can't Afford to Quit Facebook",
+      "url": "https://nickafter60.bearblog.dev/i-cant-afford-to-quit-facebook/",
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://nickafter60.bearblog.d...",
+      "score": 37
     },
     {
       "type": "HackerNews",
       "title": "Ask HN: Best short but information dense books?",
       "url": null,
       "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：...",
-      "score": 158
+      "score": 423
     },
     {
       "type": "HackerNews",
       "title": "Unauthorized exfiltration from a testing environment",
       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
       "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://blog.google/innovation...",
-      "score": 1432
+      "score": 1595
     },
     {
       "type": "HackerNews",
-      "title": "Europe's Electricity, Live",
-      "url": "https://380kv.eu/",
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://380kv.eu/...",
-      "score": 508
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://krebsonsecurity.com/20...",
+      "score": 203
     },
     {
       "type": "HackerNews",
       "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
       "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
       "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://mainichi.jp/english/ar...",
-      "score": 86
+      "score": 241
     },
     {
       "type": "HackerNews",
-      "title": "Why is everyone making the same game?",
-      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://hkattelu.com/blog/why-...",
-      "score": 50
+      "title": "Europe's Electricity, Live",
+      "url": "https://380kv.eu/",
+      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://380kv.eu/...",
+      "score": 636
     },
     {
       "type": "HackerNews",
-      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.openwall.com/lists...",
-      "score": 110
-    },
-    {
-      "type": "HackerNews",
-      "title": "A £6 radar motion sensor that detects people through a closed door",
-      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
-      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://shkspr.mobi/blog/2026/...",
-      "score": 31
+      "title": "France's National Assembly website defaced",
+      "url": "https://www.assemblee-nationale.fr/",
+      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.assemblee-national...",
+      "score": 20
     }
   ]
 }
