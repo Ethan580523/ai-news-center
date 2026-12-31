@@ -1,61 +1,61 @@
 {
-  "last_updated": "2026-12-30 21:04:01",
+  "last_updated": "2026-12-31 05:14:29",
   "news": [
+    {
+      "type": "HackerNews",
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://csrc.nist.gov/projects...",
+      "score": 447
+    },
+    {
+      "type": "HackerNews",
+      "title": "Request Your Claude Data",
+      "url": "https://declauding.org/",
+      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://declauding.org/...",
+      "score": 26
+    },
     {
       "type": "HackerNews",
       "title": "Ladybird is now available for Windows",
       "url": "https://ladybird.org/posts/windows-alpha/",
       "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://ladybird.org/posts/win...",
-      "score": 642
+      "score": 1026
     },
     {
       "type": "HackerNews",
-      "title": "RSS is the best social media network/platform/protocol",
-      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
-      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://chrs.wales/posts/rss-i...",
-      "score": 83
+      "title": "Computer, Please",
+      "url": "https://computerplease.dev/",
+      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://computerplease.dev/...",
+      "score": 99
     },
     {
       "type": "HackerNews",
       "title": "How LLMs work, an intuitive and visual guide",
       "url": "https://www.jonathanlhuang.com/llms/",
-      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.jonathanlhuang.com...",
-      "score": 446
+      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.jonathanlhuang.com...",
+      "score": 878
     },
     {
       "type": "HackerNews",
-      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-      "url": null,
-      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：...",
-      "score": 1016
+      "title": "Vegetables are now half as nutritious than 60 years ago",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.independent.co.uk/...",
+      "score": 277
     },
     {
       "type": "HackerNews",
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "url": "https://github.com/xraymemory/shrooms.md",
-      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://github.com/xraymemory/...",
-      "score": 233
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.reddit.com/r/Anthr...",
+      "score": 284
     },
     {
       "type": "HackerNews",
-      "title": "Hollowing out the entirety of society and economy",
-      "url": "https://hidde.blog/links/hollowing-out-the-entirety-of-society-and-economy/",
-      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://hidde.blog/links/hollo...",
-      "score": 68
-    },
-    {
-      "type": "HackerNews",
-      "title": "Down the USB-C rabbit hole",
-      "url": "https://chuck.is/usb-c/",
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://chuck.is/usb-c/...",
-      "score": 213
-    },
-    {
-      "type": "HackerNews",
-      "title": "SpaceX covertly used Anthropic AI to train Grok",
-      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.nytimes.com/2026/1...",
-      "score": 294
+      "title": "We live in a poorly written sci-fi movie",
+      "url": "https://galshaya.com/sci-fi",
+      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://galshaya.com/sci-fi...",
+      "score": 12
     }
   ]
 }
