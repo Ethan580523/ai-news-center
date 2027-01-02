@@ -1,61 +1,61 @@
 {
-  "last_updated": "2027-01-01 21:35:51",
+  "last_updated": "2027-01-02 05:01:00",
   "news": [
+    {
+      "type": "HackerNews",
+      "title": "Stewart Brand has died",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.nytimes.com/2027/0...",
+      "score": 201
+    },
+    {
+      "type": "HackerNews",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": null,
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：...",
+      "score": 411
+    },
+    {
+      "type": "HackerNews",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://simonwillison.net/2027...",
+      "score": 118
+    },
     {
       "type": "HackerNews",
       "title": "TRELLIS.3",
       "url": "https://microsoft.github.io/TRELLIS.3/",
       "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://microsoft.github.io/TR...",
-      "score": 478
+      "score": 743
+    },
+    {
+      "type": "HackerNews",
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "url": "https://ghost.hack.build",
+      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://ghost.hack.build...",
+      "score": 11
     },
     {
       "type": "HackerNews",
       "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
       "url": "https://ooopsie.dev/",
-      "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://ooopsie.dev/...",
-      "score": 47
+      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://ooopsie.dev/...",
+      "score": 197
     },
     {
       "type": "HackerNews",
-      "title": "localhost has automatic subdomains",
-      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://charemza.name/blog/pos...",
-      "score": 768
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://github.com/vim/vim/sec...",
+      "score": 173
     },
     {
       "type": "HackerNews",
-      "title": "What if the bottleneck is software demand, not supply?",
-      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
-      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://codemanship.wordpress....",
-      "score": 316
-    },
-    {
-      "type": "HackerNews",
-      "title": "Tell HN: Travis CI shutting down by July 2027",
-      "url": null,
-      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：...",
-      "score": 209
-    },
-    {
-      "type": "HackerNews",
-      "title": "Fifty EPUB files of materials entering public domain incl. 1931 Joy of Cooking",
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
       "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
       "summary": "【AI 视角】该技术可能彻底重构现有开发范式。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://blog.archive.org/2027/...",
-      "score": 30
-    },
-    {
-      "type": "HackerNews",
-      "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
-      "url": "https://www.heliosinc.ai/engineer",
-      "summary": "【深度财考】此话题背后折射出当下国内社交媒体的情绪共振点。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://www.heliosinc.ai/engin...",
-      "score": 1
-    },
-    {
-      "type": "HackerNews",
-      "title": "Detecting speech without AI in just 18 KiB of C",
-      "url": "https://arxiv.org/abs/2612.49265",
-      "summary": "【行业前瞻】该开源项目正在 GitHub 上引发千万级关注，其核心在于极简的架构选择。 核心价值点：1. 解决了痛点 X；2. 大幅提升了效率。建议重点关注：https://arxiv.org/abs/2612.492...",
-      "score": 23
+      "score": 190
     }
   ]
 }
